@@ -1,0 +1,231 @@
+/* ===== Variables ===== */
+:root {
+    --bg-dark: #1b2e1f;
+    --bg-mid: #2f4a34;
+    --coral-accent: #8bc34a;
+    --orange-accent: #c5e1a5;
+    --gold-accent: #d4a373;
+    --text-color: #ffffff;
+    --text-muted: #c9d9c3;
+    --white: #ffffff;
+}
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-dark);
+}
+
+/* ===== Navigation ===== */
+.navlinks {
+    display: flex;
+    justify-content: right;
+    gap: 3rem;
+    background-color: var(--bg-mid);
+    padding: 1rem;
+}
+
+.navlinks a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.navlinks a:hover {
+    color: var(--gold-accent);
+}
+
+/* ===== Main wrapper ===== */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+/* ===== Headings ===== */
+h1 {
+    font-family: 'Allura', cursive;
+    font-size: 5rem;
+    color: var(--orange-accent);
+    margin-bottom: 1rem;
+    animation: fadeSlideIn 0.8s ease-out;
+}
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    font-size: 1.4rem;
+    color: var(--orange-accent);
+    margin-bottom: 0.75rem;
+}
+
+/* ===== Hero section (home.html) ===== */
+.hero {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-muted);
+}
+
+.hero a {
+    display: inline-block;
+    background-color: var(--coral-accent);
+    color: var(--bg-dark);
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.hero a:hover {
+    background-color: var(--gold-accent);
+}
+
+/* ===== About section ===== */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about p {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--white);
+    flex-shrink: 0;
+}
+
+/* ===== Skills section ===== */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.skill-group {
+    background-color: var(--bg-mid);
+    border-left: 4px solid var(--coral-accent);
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.skill-group h2 {
+    color: var(--white);
+}
+
+.skill-group ul {
+    list-style: none;
+}
+
+.skill-group li {
+    padding: 0.25rem 0;
+    color: var(--text-muted);
+}
+
+/* ===== Contact section ===== */
+.contact p {
+    margin-bottom: 0.75rem;
+}
+
+.contact a {
+    color: var(--gold-accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+.contact-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left: 4px solid var(--coral-accent);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    max-width: 400px;
+}
+
+.contact-label {
+    font-weight: 600;
+    color: var(--white);
+    min-width: 80px;
+}
+
+.contact-box a {
+    color: var(--gold-accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Page card (used on contacts.html, about.html, etc.) ===== */
+.page-card {
+    background-color: var(--bg-mid);
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 3rem 2rem;
+    border-radius: 16px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .navlinks {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    main {
+        padding: 2rem 1rem;
+    }
+
+    .skills {
+        flex-direction: column;
+    }
+}
