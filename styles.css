@@ -57,7 +57,7 @@ main {
 /* ===== Headings ===== */
 h1 {
     font-family: 'Allura', cursive;
-    font-size: 5rem;
+    font-size: clamp(3rem, 8vw, 5rem);
     color: var(--orange-accent);
     margin-bottom: 1rem;
     animation: fadeSlideIn 0.8s ease-out;
@@ -159,6 +159,7 @@ h2 {
 }
 
 .skill-group li {
+    text-align: left;
     padding: 0.25rem 0;
     color: var(--text-muted);
 }
